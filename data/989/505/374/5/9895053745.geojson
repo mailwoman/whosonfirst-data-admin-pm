@@ -9,7 +9,19 @@
     "geom:bbox":"-56.25819,46.87494,-56.25819,46.87494",
     "geom:latitude":46.87494,
     "geom:longitude":-56.25819,
+    "gn:admin1_code":"00",
+    "gn:asciiname":"Le Sprus",
+    "gn:country_code":"PM",
+    "gn:dem":85,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":8609329,
+    "gn:latitude":46.87494,
+    "gn:longitude":-56.25819,
+    "gn:modification_date":"2025-09-26",
+    "gn:name":"Le Sprus",
     "gn:population":42,
+    "gn:timezone":"America/Miquelon",
     "iso:country":"PM",
     "mailwoman:sources":[
         {
@@ -30,6 +42,11 @@
         {
             "citation":"The hierarchy of WOF region 85677297 (Miquelon-Langlade), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 8609329: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/8609329"
         }
     ],
     "mz:is_current":1,
@@ -58,7 +75,7 @@
         }
     ],
     "wof:id":9895053745,
-    "wof:lastmodified":1795735219,
+    "wof:lastmodified":1795933054,
     "wof:name":"Le Sprus",
     "wof:parent_id":85677297,
     "wof:placetype":"locality",
