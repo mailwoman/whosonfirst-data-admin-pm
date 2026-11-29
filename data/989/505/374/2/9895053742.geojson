@@ -9,7 +9,19 @@
     "geom:bbox":"-56.36861,47.00833,-56.36861,47.00833",
     "geom:latitude":47.00833,
     "geom:longitude":-56.36861,
+    "gn:admin1_code":"00",
+    "gn:asciiname":"La Ferme de la Pointe au Cheval",
+    "gn:country_code":"PM",
+    "gn:dem":-9999,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPLF",
+    "gn:geonameid":3425813,
+    "gn:latitude":47.00833,
+    "gn:longitude":-56.36861,
+    "gn:modification_date":"2025-09-26",
+    "gn:name":"La Ferme de la Pointe au Cheval",
     "gn:population":69,
+    "gn:timezone":"America/Miquelon",
     "iso:country":"PM",
     "mailwoman:sources":[
         {
@@ -30,6 +42,11 @@
         {
             "citation":"The hierarchy of WOF region 85677297 (Miquelon-Langlade), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 3425813: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/3425813"
         }
     ],
     "mz:is_current":1,
@@ -58,7 +75,7 @@
         }
     ],
     "wof:id":9895053742,
-    "wof:lastmodified":1795735219,
+    "wof:lastmodified":1795933054,
     "wof:name":"La Ferme de la Pointe au Cheval",
     "wof:parent_id":85677297,
     "wof:placetype":"locality",

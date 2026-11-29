@@ -9,7 +9,19 @@
     "geom:bbox":"-56.34583,46.87222,-56.34583,46.87222",
     "geom:latitude":46.87222,
     "geom:longitude":-56.34583,
+    "gn:admin1_code":"00",
+    "gn:asciiname":"La Ferme du Ruisseau Debons",
+    "gn:country_code":"PM",
+    "gn:dem":2,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPLF",
+    "gn:geonameid":3425689,
+    "gn:latitude":46.87222,
+    "gn:longitude":-56.34583,
+    "gn:modification_date":"2025-09-26",
+    "gn:name":"La Ferme du Ruisseau Debons",
     "gn:population":102,
+    "gn:timezone":"America/Miquelon",
     "iso:country":"PM",
     "mailwoman:sources":[
         {
@@ -30,6 +42,11 @@
         {
             "citation":"The hierarchy of WOF region 85677297 (Miquelon-Langlade), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 3425689: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/3425689"
         }
     ],
     "mz:is_current":1,
@@ -58,7 +75,7 @@
         }
     ],
     "wof:id":9895053739,
-    "wof:lastmodified":1795735219,
+    "wof:lastmodified":1795933054,
     "wof:name":"La Ferme du Ruisseau Debons",
     "wof:parent_id":85677297,
     "wof:placetype":"locality",
